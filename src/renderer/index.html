@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'" />
+    <title>CsPracticeHub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="topbar">
+      <div class="brand" id="brand" title="CsPracticeHub">
+        <span class="logo">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.2 20.4 6.6v10.8L12 21.8 3.6 17.4V6.6z" />
+            <circle cx="12" cy="12" r="3.1" class="logo-core" />
+          </svg>
+        </span>
+      </div>
+
+      <div id="nav-controls">
+        <button class="icon-btn" id="btn-home" title="Home" disabled>
+          <svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" /></svg>
+        </button>
+        <button class="icon-btn" id="btn-back" title="Back" disabled>
+          <svg viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5" /></svg>
+        </button>
+        <button class="icon-btn" id="btn-forward" title="Forward" disabled>
+          <svg viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5" /></svg>
+        </button>
+        <button class="icon-btn" id="btn-reload" title="Reload" disabled>
+          <svg viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.1-5M19 4v4h-4" /></svg>
+        </button>
+        <button class="icon-btn" id="btn-external" title="Open in default browser" hidden>
+          <svg viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M18 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4" /></svg>
+        </button>
+      </div>
+
+      <div class="bar-right">
+        <button class="steam-btn" id="btn-steam" title="Open steamcommunity.com">
+          <svg class="steam-mark" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="14.4" cy="8.6" r="3.4" />
+            <circle cx="14.4" cy="8.6" r="1.4" class="steam-core" />
+            <path d="M2.8 15.2 8.4 13" />
+            <circle cx="7.4" cy="16.6" r="2.9" class="steam-trigger" />
+          </svg>
+          <span>Sign in with Steam</span>
+        </button>
+
+        <div class="win-controls">
+          <button class="win-btn" id="win-min" title="Minimize">
+            <svg viewBox="0 0 12 12"><path d="M2 6h8" /></svg>
+          </button>
+          <button class="win-btn" id="win-max" title="Maximize">
+            <svg viewBox="0 0 12 12" id="max-icon"><rect x="2.5" y="2.5" width="7" height="7" rx="1" /></svg>
+          </button>
+          <button class="win-btn danger" id="win-close" title="Close">
+            <svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="home">
+      <div class="glow"></div>
+
+      <section class="hero">
+        <span class="eyebrow">Counter-Strike 2</span>
+        <h1>CsPracticeHub</h1>
+        <p>Your launchpad for aim training, retakes and practice servers.</p>
+      </section>
+
+      <section class="cards">
+        <button class="card" data-site="xplay">
+          <span class="card-badge">Practice</span>
+          <h2>XPlay.gg</h2>
+          <p>Retakes, deathmatch and aim servers with ranked matchmaking.</p>
+          <span class="card-link">xplay.gg <em>&#8594;</em></span>
+        </button>
+
+        <button class="card" data-site="cybershoke">
+          <span class="card-badge">Practice</span>
+          <h2>Cybershoke</h2>
+          <p>Community servers: retake, executes, 1v1 arena, surf and more.</p>
+          <span class="card-link">cybershoke.net <em>&#8594;</em></span>
+        </button>
+      </section>
+
+      <footer>Opens inside the app &mdash; hit the home icon to come back.</footer>
+    </main>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

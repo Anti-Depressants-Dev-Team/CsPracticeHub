@@ -1,0 +1,33 @@
+{
+  "name": "cspracticehub",
+  "version": "1.0.0",
+  "description": "CS2 practice hub - quick access to community aim/practice servers",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "icon": "node build/make-icon.js"
+  },
+  "author": "Yabosen",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.yabosen.cspracticehub",
+    "productName": "CsPracticeHub",
+    "files": [
+      "src/**/*",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    }
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}
